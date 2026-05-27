@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Payslip</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+padding:40px;
+}
+
+.card{
+width:400px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+h2{
+text-align:center;
+color:blue;
+}
+
+p{
+font-size:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h2>Employee Payslip</h2>
+
+<p>
+<b>Name:</b>
+<span th:text="${payslip.employeeName}"></span>
+</p>
+
+<p>
+<b>Days Present:</b>
+<span th:text="${payslip.daysPresent}"></span>
+</p>
+
+<p>
+<b>Total Salary:</b>
+₹ <span th:text="${payslip.totalSalary}"></span>
+</p>
+
+</div>
+
+</body>
+</html>
